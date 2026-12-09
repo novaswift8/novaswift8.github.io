@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一区高淸一区_高清一区品牌影像_一区高淸视觉体验中心</title>
+<meta name="description" content="一区高淸一区品牌官网，专注高清影像内容与视觉体验，呈现一区高淸拍摄、调色、视觉定制与生活方式场景，传递清晰有质感的品牌影像主张。">
+<meta name="keywords" content="一区高淸一区,高清一区,一区高淸,品牌影像,视觉体验">
+<link rel="canonical" href="https://www.yiqu-gaoqing.example.com/">
+<meta property="og:title" content="一区高淸一区_高清一区品牌影像_一区高淸视觉体验中心">
+<meta property="og:description" content="一区高淸一区品牌官网，专注高清影像内容与视觉体验，传递清晰有质感的品牌影像主张。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#0f3d8a;
+  --brand-soft:#e8f1ff;
+  --accent:#ff7a45;
+  --ink:#16202e;
+  --ink-2:#44546a;
+  --line:#dde6f2;
+  --bg:#f6f9fe;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(25,60,120,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--brand);text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem)}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:1.12rem}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:200}
+.skip:focus{left:1em;top:1em}
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--brand-dark)}
+.logo .dot{width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+.logo:hover{text-decoration:none}
+nav.main{display:flex;align-items:center;gap:.25rem;flex-wrap:wrap}
+nav.main a{
+  padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible,nav.main a.active{
+  background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;outline:none;
+}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;align-items:center;justify-content:center;cursor:pointer;color:var(--ink);
+}
+.burger span{display:block;width:20px;height:2px;background:currentColor;position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:currentColor}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+@media (max-width:860px){
+  .burger{display:flex}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;flex-direction:column;align-items:stretch;
+    padding:.6rem 4%;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+  }
+  nav.main.open{display:flex}
+  nav.main a{padding:.75rem .6rem;border-radius:8px;font-size:1rem}
+}
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0d2a5c 0%,#1f6feb 55%,#3f9bff 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(255,122,69,.45),transparent 45%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;padding:clamp(2.4rem,7vw,5rem) 0;display:grid;gap:2rem;grid-template-columns:1.1fr .9fr;align-items:center}
+.hero h1{color:#fff;margin-bottom:.4em}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.15rem);color:#e3eeff;max-width:38em}
+.hero .tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:.28rem .8rem;border-radius:999px;font-size:.85rem;margin-bottom:1rem;letter-spacing:.06em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.98rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(255,122,69,.4)}
+.btn-primary:hover{background:#ff6a2e;color:#fff}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-media{position:relative}
+.hero-media img{border-radius:20px;box-shadow:0 22px 50px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.28)}
+.hero-badge{
+  position:absolute;bottom:-16px;left:-12px;background:#fff;color:var(--brand-dark);
+  border-radius:14px;padding:.7rem 1rem;font-size:.88rem;font-weight:700;box-shadow:var(--shadow);
+  display:flex;gap:.5rem;align-items:center;
+}
+.hero-badge b{color:var(--accent);font-size:1.15rem}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero-badge{left:0;bottom:-14px}
+}
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:46em;margin-bottom:2rem}
+.section-head .kicker{display:inline-block;color:var(--brand);font-weight:800;font-size:.85rem;letter-spacing:.16em;margin-bottom:.5rem}
+.section-head p{color:var(--ink-2)}
+.alt{background:#fff}
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:980px){.g3,.g4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d8f7}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{margin-bottom:.4rem}
+.card-body p{color:var(--ink-2);font-size:.94rem;margin-bottom:.8rem}
+.meta{font-size:.8rem;color:#7c8aa0;margin-top:auto}
+.chip{display:inline-block;background:var(--brand-soft);color:var(--brand-dark);border-radius:999px;padding:.16rem .7rem;font-size:.76rem;font-weight:700;margin-bottom:.6rem}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;background:linear-gradient(120deg,#0f3d8a,#1f6feb);border-radius:22px;padding:2rem 1.4rem;color:#fff;text-align:center}
+.stats .num{font-size:clamp(1.5rem,3.4vw,2.3rem);font-weight:800;color:#ffd9c6}
+.stats .lbl{font-size:.86rem;color:#dce9ff}
+@media (max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.toolbar input[type=search]{
+  flex:1 1 240px;max-width:340px;padding:.7rem 1rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;background:#fff;color:var(--ink);outline:none;transition:border-color .2s,box-shadow .2s;
+}
+.toolbar input[type=search]:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,235,.18)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.88rem;font-weight:600;cursor:pointer;transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty{color:#7c8aa0;text-align:center;padding:2rem 0;grid-column:1/-1;display:none}
+/* article list */
+.posts{display:grid;gap:1.2rem}
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.post:hover{border-color:#c3d8f7;box-shadow:0 8px 22px rgba(25,60,120,.07)}
+.post h3{margin-bottom:.4rem}
+.post p{color:var(--ink-2);font-size:.95rem;margin-bottom:.6rem}
+.post-actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:.4rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.32rem .85rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;
+  transition:all .2s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+.act.like.on{background:#fff0ea;border-color:var(--accent);color:#d24b10}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;color:var(--ink);
+  padding:1rem 3rem 1rem 1.2rem;cursor:pointer;position:relative;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q::after{content:"+";position:absolute;right:1.2rem;top:50%;transform:translateY(-50%);font-size:1.3rem;color:var(--brand);transition:transform .25s}
+.faq-item.open .faq-q::after{transform:translateY(-50%) rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.95rem}
+.faq-a div{padding:0 1.2rem 1.1rem}
+.faq-item.open .faq-a{max-height:320px}
+/* contact / footer */
+.cta{
+  background:linear-gradient(130deg,#102a56,#1f6feb);color:#fff;border-radius:22px;
+  padding:clamp(1.8rem,5vw,3rem);display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#dce9ff}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 180px;padding:.75rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.5);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;outline:none;font-family:inherit;
+}
+.cta-form input::placeholder{color:#c8daf7}
+.cta-form input:focus{border-color:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.22)}
+.cta-form .btn-primary{flex:0 0 auto}
+.toast-tip{font-size:.85rem;color:#ffd9c6;min-height:1.4em;margin-top:.6rem}
+@media (max-width:800px){.cta{grid-template-columns:1fr}}
+footer.site{background:#0c1c33;color:#adc0da;padding:3rem 0 1.5rem;font-size:.92rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+footer.site a{color:#adc0da}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.5rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2.2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8ba0bd}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+/* top btn */
+#toTop{
+  position:fixed;right:18px;bottom:22px;z-index:120;width:48px;height:48px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .2s;
+}
+#toTop.show{opacity:1;visibility:visible}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);background:#12335f;color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:300;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.profile-line{display:flex;gap:.6rem;align-items:center;font-size:.85rem;color:#7c8aa0}
+.avatar{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:.8rem;flex:0 0 auto}
+.quote{background:var(--brand-soft);border-left:4px solid var(--brand);border-radius:0 12px 12px 0;padding:1rem 1.2rem;color:var(--brand-dark);font-weight:600;margin:1.2rem 0}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="一区高淸一区 首页"><span class="dot" aria-hidden="true"></span>一区高淸一区</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="site-nav"><span aria-hidden="true"></span></button>
+    <nav class="main" id="site-nav" aria-label="主导航">
+      <a href="#highlights" class="active">品牌亮点</a>
+      <a href="#works">影像作品</a>
+      <a href="#insight">行业观察</a>
+      <a href="#service">服务方案</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">合作咨询</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="tag">一区高淸一区 · 清晰影像品牌</span>
+        <h1 id="hero-title">一区高淸一区：让每一帧画面都清晰有据</h1>
+        <p class="lead">一区高淸一区以高清影像为核心，围绕拍摄、调色、呈现与场景体验展开长期实践。我们相信，清晰不只是分辨率，更是叙事、质感与观看体验的统一。高清一区的每一次输出，都从真实场景出发。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览影像作品</a>
+          <a class="btn btn-ghost" href="#service">查看服务方案</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=900&q=70" alt="一区高淸一区品牌影像中的高清画面与光影细节" width="900" height="600">
+        <div class="hero-badge"><b>4K</b><span>一区高淸一区影像基准</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="highlights" aria-labelledby="hl-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">BRAND HIGHLIGHTS</span>
+        <h2 id="hl-title">一区高淸一区的品牌亮点</h2>
+        <p>一区高淸一区把清晰当作一条完整的链路：从取景开始，到成片落地，每个环节都有明确标准。高清一区不是一句口号，而是一套可以复用的工作方法。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="一区高淸一区拍摄现场的高清摄像设备与灯组" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="chip">拍摄标准</span>
+            <h3>取景即清晰</h3>
+            <p>一区高淸一区在拍摄阶段就锁定画幅、帧率与光线容差，避免后期补救。镜头语言服务于内容，而不是堆叠参数。</p>
+            <p class="meta">一区高淸 · 影像基准</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=700&q=70" alt="一区高淸一区调色台上的高清画面色彩校准" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="chip">色彩质感</span>
+            <h3>调色有依据</h3>
+            <p>高清一区的色彩方案建立在场景逻辑上：室内暖调、户外通透、夜间克制。一区高淸一区拒绝过度风格化，保留真实层次。</p>
+            <p class="meta">一区高淸 · 色彩管理</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=70" alt="一区高淸一区团队在讨论影像呈现与观看体验" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="chip">观看体验</span>
+            <h3>呈现要自然</h3>
+            <p>一区高淸一区关注屏幕端的真实观感：移动端小窗、客厅大屏、户外高亮环境，都有对应的清晰策略与码率安排。</p>
+            <p class="meta">一区高淸 · 多端适配</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="stats" style="margin-top:2.4rem">
+        <div><div class="num">12+</div><div class="lbl">覆盖影像场景</div></div>
+        <div><div class="num">380</div><div class="lbl">已完成高清项目</div></div>
+        <div><div class="num">96%</div><div class="lbl">一区高淸成片交付率</div></div>
+        <div><div class="num">4K</div><div class="lbl">高清一区基准画质</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="alt" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">SELECTED WORKS</span>
+        <h2 id="works-title">一区高淸一区影像作品</h2>
+        <p>以下作品来自一区高淸一区近年的高清影像实践，涵盖城市、人文、生活方式与商业场景。可按标签筛选，也可直接搜索标题与简介中的关键词，快速找到你关心的方向。</p>
+      </div>
+
+      <div class="toolbar">
+        <label for="searchInput" class="sr-only">搜索一区高淸一区作品</label>
+        <input id="searchInput" type="search" placeholder="搜索作品标题或关键词，例如：城市、晨光" autocomplete="off">
+        <div class="tags" id="tagGroup" role="group" aria-label="作品标签筛选">
+          <button class="tag-btn active" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-tag="城市" aria-pressed="false">城市</button>
+          <button class="tag-btn" data-tag="人文" aria-pressed="false">人文</button>
+          <button class="tag-btn" data-tag="生活" aria-pressed="false">生活</button>
+          <button class="tag-btn" data-tag="商业" aria-pressed="false">商业</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="workGrid">
+        <article class="card" data-tags="城市">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=700&q=70" alt="一区高淸一区城市夜景高清影像作品" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="chip">城市</span>
+            <h3>夜行一区：城市光带</h3>
+            <p>以夜间街道为线索，一区高淸一区用低噪点高感光方案记录城市呼吸，高清一区在暗部保留细节，画面不糊不脏。</p>
+            <p class="meta">杭州 · 2026</p>
+          </div>
+        </article>
+        <article class="card" data-tags="人文">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=70" alt="一区高淸一区人文题材中人物与书架的清晰画面" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="chip">人文</span>
+            <h3>一区高淸：午后书页</h3>
+            <p>一区高淸一区把镜头放慢，记录阅读者在自然光下的表情纹理。高清一区的近景质感来自对光线与皮肤色调的耐心校准。</p>
+            <p class="meta">南京 · 2026</p>
+          </div>
+        </article>
+        <article class="card" data-tags="生活">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70" alt="一区高淸一区生活方式作品中的咖啡与晨光细节" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="chip">生活</span>
+            <h3>晨光手记：一杯的温度</h3>
+            <p>一区高淸一区记录的日常并不宏大，却足够清晰。蒸汽、杯壁反光与桌面木纹，在高清一区镜头里层次分明。</p>
+            <p class="meta">上海 · 2025</p>
+          </div>
+        </article>
+        <article class="card" data-tags="商业">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=70" alt="一区高淸一区商业空间中陈列与灯光的高清呈现" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="chip">商业</span>
+            <h3>空间叙事：店铺的清晰度</h3>
+            <p>为一区高淸一区商业客户定制的空间影像，强调材质与光影关系。高清一区让陈列细节在宣传物料上依然可辨。</p>
+            <p class="meta">上海 · 2025</p>
+          </div>
+        </article>
+        <article class="card" data-tags="城市 人文">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="一区高淸一区城市天际线与建筑线条的高清影像" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="chip">城市 · 人文</span>
+            <h3>一区高淸：建筑的表情</h3>
+            <p>一区高淸一区用长焦压缩城市层次，高清一区在玻璃幕墙与云层之间找到秩序。清晰不是锐化，而是结构准确。</p>
+            <p class="meta">深圳 · 2025</p>
+          </div>
+        </article>
+        <article class="card" data-tags="生活 商业">
+          <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=700&q=70" alt="一区高淸一区办公与生活场景中的高清工作画面" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="chip">生活 · 商业</span>
+            <h3>工作日常：稳定输出</h3>
+            <p>一区高淸一区把办公场景拍得不生硬，重点在于真实光线与自然动作。高清一区为品牌内容提供可持续的素材库。</p>
+            <p class="meta">北京 · 2025</p>
+          </div>
+        </article>
+        <p class="empty" id="emptyTip">没有找到匹配的一区高淸一区作品，试试其他关键词或切换标签。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" aria-labelledby="insight-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">INSIGHT</span>
+        <h2 id="insight-title">一区高淸一区行业观察</h2>
+        <p>高清一区正在成为内容竞争的基础设施。一区高淸一区结合一线项目经验，整理出几条值得关注的趋势与判断，供品牌与创作者参考。</p>
+      </div>
+      <div class="posts" id="postList">
+        <article class="post">
+          <h3>高清一区不只拼参数，更拼一致性</h3>
+          <p>一区高淸一区在多项目并行时发现，单条片子的清晰度容易做到，难的是长期稳定的输出。建立统一的拍摄参数、调色模板与交付规范，才能让高清一区成为品牌的稳定资产，而不是偶发的高光时刻。</p>
+          <div class="post-actions">
+            <button class="act like" data-target="p1" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <b class="like-num">36</b></button>
+            <button class="act fav" data-target="p1" aria-pressed="false"><span aria-hidden="true">★</span> 收藏</button>
+            <button class="act copy" data-copy="https://www.yiqu-gaoqing.example.com/#insight">复制链接</button>
+          </div>
+        </article>
+        <article class="post">
+          <h3>一区高淸在移动端小窗里的清晰策略</h3>
+          <p>一区高淸一区观察大量观看行为后发现，用户多数时间在手机小窗浏览。高清一区需要重新安排构图重心与字幕安全区，让主体在小尺寸下仍然清楚。画面清晰，首先是信息清晰。</p>
+          <div class="post-actions">
+            <button class="act like" data-target="p2" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <b class="like-num">28</b></button>
+            <button class="act fav" data-target="p2" aria-pressed="false"><span aria-hidden="true">★</span> 收藏</button>
+            <button class="act copy" data-copy="https://www.yiqu-gaoqing.example.com/#insight">复制链接</button>
+          </div>
+        </article>
+        <article class="post">
+          <h3>一区高淸一区的色彩克制原则</h3>
+          <p>一区高淸一区在调色时坚持“先还原、再表达”。高清一区不等于高饱和，过度滤镜会削弱真实质感。把白平衡、肤色与暗部层次处理干净，画面自然透亮，观众才愿意多停留几秒。</p>
+          <div class="post-actions">
+            <button class="act like" data-target="p3" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <b class="like-num">45</b></button>
+            <button class="act fav" data-target="p3" aria-pressed="false"><span aria-hidden="true">★</span> 收藏</button>
+            <button class="act copy" data-copy="https://www.yiqu-gaoqing.example.com/#insight">复制链接</button>
+          </div>
+        </article>
+        <article class="post">
+          <h3>高清一区的交付：从文件到体验</h3>
+          <p>一区高淸一区把交付理解为体验设计。高清一区需要匹配播放环境、码率与设备能力，避免“源文件很清晰、用户看到很模糊”。统一命名、压缩策略与多端预览，是一区高淸一区的基本功。</p>
+          <div class="post-actions">
+            <button class="act like" data-target="p4" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <b class="like-num">19</b></button>
+            <button class="act fav" data-target="p4" aria-pressed="false"><span aria-hidden="true">★</span> 收藏</button>
+            <button class="act copy" data-copy="https://www.yiqu-gaoqing.example.com/#insight">复制链接</button>
+          </div>
+        </article>
+      </div>
+      <div class="quote">一区高淸一区的判断很简单：让画面回到内容本身，让清晰成为默认，而不是卖点。</div>
+    </div>
+  </section>
+
+  <section id="service" class="alt" aria-labelledby="service-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">SERVICE</span>
+        <h2 id="service-title">一区高淸一区服务方案</h2>
+        <p>一区高淸一区围绕高清影像提供从策划到交付的完整服务，适配品牌内容、城市记录与生活方式场景。高清一区的方案可以按项目定制，也可以按季度持续合作。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1502982720700-bfff97f2ecac?auto=format&fit=crop&w=800&q=70" alt="一区高淸一区影像策划会议与拍摄方案讨论" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="chip">方案一</span>
+            <h3>高清影像定制拍摄</h3>
+            <p>从脚本、分镜到现场执行，一区高淸一区以清晰为第一目标完成拍摄。适用于品牌短片、城市宣传与人物纪录。高清一区团队会提前完成机位与光线测试，减少现场不确定性。</p>
+            <p class="meta">周期：7—21 天 · 含成片与素材</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=800&q=70" alt="一区高淸一区后期团队进行高清调色与剪辑" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="chip">方案二</span>
+            <h3>高清一区后期与调色</h3>
+            <p>针对已有素材提供一区高淸一区标准后期：统一色彩、修复噪点、优化锐度与输出多端版本。高清一区不会用过度滤镜掩盖问题，而是逐项还原画面本来的信息。</p>
+            <p class="meta">周期：3—10 天 · 支持多版本交付</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=70" alt="一区高淸一区团队为客户讲解高清影像长期内容策略" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="chip">方案三</span>
+            <h3>长期内容共建</h3>
+            <p>一区高淸一区以季度为单位，为品牌搭建可持续的高清素材库。高清一区强调节奏与一致性，让每一次发布都保持统一质感，而不是临时拼凑。</p>
+            <p class="meta">周期：季度起 · 含内容规划与复盘</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="一区高淸一区多端预览与高清播放测试场景" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="chip">方案四</span>
+            <h3>多端清晰度适配</h3>
+            <p>一区高淸一区为同一内容输出电视、桌面、移动与户外屏版本，并给出码率与色彩建议。高清一区的目标是让用户在任何设备上看到的画面都清楚、舒服、不刺眼。</p>
+            <p class="meta">周期：2—5 天 · 含播放测试报告</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">一区高淸一区常见问答</h2>
+        <p>关于高清一区与合作流程，一区高淸一区整理了高频问题。点击问题即可展开查看，若仍有疑问，可通过页面底部入口联系我们。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一区高淸一区的“高清”具体指什么？</button>
+          <div class="faq-a"><div>一区高淸一区所说的清晰，包含分辨率、噪点控制、色彩准确与观看适配四个维度。高清一区不是单纯提高像素，而是保证画面信息在小屏和大屏上都能被准确读取。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">高清一区项目一般需要多久？</button>
+          <div class="faq-a"><div>一区高淸一区会根据内容体量给出排期。单条短片通常 7—21 天，纯后期项目 3—10 天。高清一区会在启动前确认脚本、拍摄窗口与审片节点，减少返工。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一区高淸一区是否支持外地拍摄？</button>
+          <div class="faq-a"><div>支持。一区高淸一区会提前完成场地勘景与设备清单确认，高清一区团队按项目需要组建轻量小组出行，保证现场效率与画面稳定。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">已有素材可以交给一区高淸一区做高清优化吗？</button>
+          <div class="faq-a"><div>可以。一区高淸一区提供素材诊断，先判断可优化空间，再决定调色、降噪或重新输出。高清一区会如实说明素材上限，不做过度承诺。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何与一区高淸一区开始合作？</button>
+          <div class="faq-a"><div>在页面底部留言或发送需求简述即可。一区高淸一区会在一个工作日内回复，并提供高清一区项目建议书与初步排期，确认后再进入执行阶段。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="contact-title">和一区高淸一区聊聊你的影像计划</h2>
+          <p>无论是一次城市记录、一支品牌短片，还是一套长期高清素材库，一区高淸一区都愿意从清晰出发，和你一起把内容做扎实。留下联系方式，我们会尽快回应。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="ctaForm" novalidate>
+            <label for="emailInput" class="sr-only">你的邮箱</label>
+            <input id="emailInput" type="email" placeholder="填写邮箱，获取高清一区方案" required>
+            <button class="btn btn-primary" type="submit">提交需求</button>
+          </form>
+          <p class="toast-tip" id="formTip" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>一区高淸一区</h3>
+        <p>一区高淸一区专注高清影像内容与视觉体验，围绕拍摄、调色、呈现与多端适配持续实践，让清晰成为品牌内容的默认标准。</p>
+        <p class="profile-line"><span class="avatar" aria-hidden="true">清</span> 高清一区内容与影像团队</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#highlights">品牌亮点</a></li>
+          <li><a href="#works">影像作品</a></li>
+          <li><a href="#insight">行业观察</a></li>
+          <li><a href="#service">服务方案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注方向</h3>
+        <ul>
+          <li><a href="#works">城市高清影像</a></li>
+          <li><a href="#works">人文纪录</a></li>
+          <li><a href="#works">生活方式内容</a></li>
+          <li><a href="#service">品牌视觉定制</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与合作</h3>
+        <ul>
+          <li>邮箱：hello@yiqu-gaoqing.example.com</li>
+          <li>工作时间：周一至周五 9:30—18:30</li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">提交需求</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 一区高淸一区 · 高清一区品牌影像</span>
+      <span>本页面内容用于一区高淸一区品牌展示与高清一区内容说明</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "一区高淸一区",
+      "url": "https://www.yiqu-gaoqing.example.com/",
+      "description": "一区高淸一区专注高清影像内容与视觉体验，提供拍摄、调色、多端适配与品牌影像方案。",
+      "email": "hello@yiqu-gaoqing.example.com",
+      "foundingDate": "2021"
+    },
+    {
+      "@type": "WebSite",
+      "name": "一区高淸一区",
+      "url": "https://www.yiqu-gaoqing.example.com/",
+      "inLanguage": "zh-CN",
+      "description": "一区高淸一区品牌官网，呈现高清一区影像作品、行业观察与服务方案。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('site-nav');
+  if (burger && nav) {
+    burger.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    nav.addEventListener('click', function(e){
+      if (e.target.tagName === 'A' && nav.classList.contains('open')) {
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  // 导航高亮（滚动）
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateNav(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if (sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }
+  window.addEventListener('scroll', updateNav, {passive:true});
+  updateNav();
+
+  // 搜索 + 标签筛选
+  var searchInput = document.getElementById('searchInput');
+  var tagGroup = document.getElementById('tagGroup');
+  var workGrid = document.getElementById('workGrid');
+  var emptyTip = document.getElementById('emptyTip');
+  var cards = workGrid ? Array.prototype.slice.call(workGrid.querySelectorAll('.card')) : [];
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = card.textContent.toLowerCase();
+      var tagOk = currentTag === 'all' || tags.indexOf(currentTag) > -1;
+      var qOk = !q || text.indexOf(q) > -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    if (emptyTip) emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilter);
+  }
+  if (tagGroup) {
+    tagGroup.addEventListener('click', function(e){
+      var btn = e.target.closest('.tag-btn');
+      if (!btn) return;
+      Array.prototype.forEach.call(tagGroup.querySelectorAll('.tag-btn'), function(b){
+        b.classList.remove('active');
+        b.setAttribute('aria-pressed','false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed','true');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  }
+
+  // 点赞 / 收藏
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.act.like');
+    if (likeBtn) {
+      var num = likeBtn.querySelector('.like-num');
+      var n = parseInt(num.textContent, 10) || 0;
+      var on = likeBtn.classList.toggle('on');
+      num.textContent = on ? n + 1 : Math.max(0, n - 1);
+      likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      return;
+    }
+    var favBtn = e.target.closest('.act.fav');
+    if (favBtn) {
+      var favOn = favBtn.classList.toggle('on');
+      favBtn.setAttribute('aria-pressed', favOn ? 'true' : 'false');
+      favBtn.innerHTML = favOn ? '<span aria-hidden="true">★</span> 已收藏' : '<span aria-hidden="true">★</span> 收藏';
+      showToast(favOn ? '已收藏这条一区高淸一区观察' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.act.copy');
+    if (copyBtn) {
+      var link = copyBtn.getAttribute('data-copy') || window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制，可分享高清一区内容');
+        }).catch(function(){
+          showToast('复制失败，请手动复制当前地址');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制地址');
+      }
+    }
+  });
+
+  // FAQ 折叠展开
+  var faqList = document.getElementById('faqList');
+  if (faqList) {
+    faqList.addEventListener('click', function(e){
+      var q = e.target.closest('.faq-q');
+      if (!q) return;
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+
+  // 表单提示
+  var ctaForm = document.getElementById('ctaForm');
+  var emailInput = document.getElementById('emailInput');
+  var formTip = document.getElementById('formTip');
+  if (ctaForm) {
+    ctaForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var v = (emailInput.value || '').trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+      if (!ok) {
+        formTip.textContent = '请填写有效的邮箱地址，方便一区高淸一区回复你。';
+        emailInput.focus();
+        return;
+      }
+      formTip.textContent = '已收到你的需求，一区高淸一区会在一个工作日内联系你。';
+      showToast('需求已提交，感谢关注高清一区');
+      ctaForm.reset();
+    });
+  }
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  // 初始筛选执行一次
+  applyFilter();
+})();
+</script>
+</body>
+</html>
